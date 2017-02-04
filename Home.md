@@ -1,4 +1,4 @@
-# [프로그램 설정]<http://google.com>
+# [프로그램 설정](http://google.com)
 
 
 ## INI 설정 파일
